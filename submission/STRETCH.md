@@ -64,6 +64,11 @@ Mọi phép đo dùng tập kiểm định thật chia theo cảnh, ngưỡng qu
   `v1` chủ yếu dựa vào kênh ban ngày. Mẫu đêm mưa mà nó sai tự tin buộc mô hình giảm trọng số các kênh đó, nên ban ngày kém đi. P1 và P2 cho cùng chiều.
 - **Mặt trái:** tên "mẫu khó" dễ gây hiểu nhầm. `|p − 0,5|` nhỏ chọn mẫu `v1` **phân vân**, và bỏ qua 105 mẫu `v1` sai tự tin. Chính các mẫu đó dạy nhiều nhất về đêm mưa: ở `α` = 0,10, thêm chúng vào nhóm mẫu khó thì Recall đêm mưa tăng từ 88,3 % lên 98,3 %, còn thêm mẫu `v1` đúng tự tin thì giảm xuống 83,3 %. P1 và P2 cho cùng chiều. Vậy cùng một nhóm mẫu vừa giúp đêm mưa vừa hại ban ngày, và hard-mining bỏ nhóm này nên đánh đổi theo hướng bảo vệ ban ngày.
 
+## Công cụ kiểm chứng kèm theo (không thuộc ST1, ST2)
+
+- `python stretch/verify_report.py`: đo lại các số trong `REPORT.md` không có sẵn trong `results/`.
+- `python stretch/stress_recipe.py`: thử `build_v2_recipe` trên 9 kịch bản khó tự dựng, mỗi kịch bản 10 gói, mỗi gói có tập test riêng. Trung bình đạt 14,1/15 theo công thức điểm của `evaluate.py`; kịch bản yếu nhất là rớt tín hiệu 42 % (0,89/1, gói thấp nhất 0,57). Đây không phải gói Release Pack, nên chỉ là ước lượng.
+
 ## Giới hạn
 
 - `α*` được chọn và đo trên cùng tập kiểm định. Đêm mưa chỉ có 60 mẫu dương, nên 1 mẫu tương đương 1,7 điểm %; chênh lệch 1–3 điểm % chưa đủ để kết luận chắc chắn.

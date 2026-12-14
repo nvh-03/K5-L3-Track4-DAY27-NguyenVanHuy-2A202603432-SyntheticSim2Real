@@ -1,0 +1,84 @@
+{
+  "first_seed": 2001,
+  "seeds_per_scenario": 10,
+  "scenarios": {
+    "chuẩn": {
+      "score": 0.93223,
+      "night_f1": 0.914696,
+      "v1_night_f1": 0.650557,
+      "day_f1_drop": 0.015948,
+      "ece": 0.038274,
+      "score_min": 0.788713
+    },
+    "ảo giác 55 %": {
+      "score": 0.940488,
+      "night_f1": 0.919193,
+      "v1_night_f1": 0.650557,
+      "day_f1_drop": 0.015122,
+      "ece": 0.038707,
+      "score_min": 0.764683
+    },
+    "lật 20 % nhãn qua cổng": {
+      "score": 0.974509,
+      "night_f1": 0.929592,
+      "v1_night_f1": 0.650557,
+      "day_f1_drop": 0.017725,
+      "ece": 0.039709,
+      "score_min": 0.840961
+    },
+    "sim hỏng 20 %, lệch mạnh": {
+      "score": 0.952966,
+      "night_f1": 0.917811,
+      "v1_night_f1": 0.650557,
+      "day_f1_drop": 0.015808,
+      "ece": 0.040156,
+      "score_min": 0.788713
+    },
+    "chỉ còn 12 % mẫu dương": {
+      "score": 0.92676,
+      "night_f1": 0.923477,
+      "v1_night_f1": 0.650557,
+      "day_f1_drop": 0.019557,
+      "ece": 0.037573,
+      "score_min": 0.794357
+    },
+    "chỉ còn 4 % mẫu dương": {
+      "score": 0.931745,
+      "night_f1": 0.90922,
+      "v1_night_f1": 0.650557,
+      "day_f1_drop": 0.017593,
+      "ece": 0.037582,
+      "score_min": 0.688854
+    },
+    "chỉ còn 10 % mẫu âm": {
+      "score": 0.978004,
+      "night_f1": 0.935331,
+      "v1_night_f1": 0.650557,
+      "day_f1_drop": 0.018487,
+      "ece": 0.037759,
+      "score_min": 0.935278
+    },
+    "rớt tín hiệu 42 %": {
+      "score": 0.890603,
+      "night_f1": 0.906916,
+      "v1_night_f1": 0.606921,
+      "day_f1_drop": 0.023712,
+      "ece": 0.039562,
+      "score_min": 0.571832
+    },
+    "gộp nhiều lỗi": {
+      "score": 0.926573,
+      "night_f1": 0.903761,
+      "v1_night_f1": 0.64061,
+      "day_f1_drop": 0.01808,
+      "ece": 0.040182,
+      "score_min": 0.770254
+    }
+  },
+  "summary": {
+    "mean_points_of_15": 14.089797,
+    "n_packs": 90,
+    "five_pack_p5": 13.118113,
+    "five_pack_p95": 14.79864
+  }
+}

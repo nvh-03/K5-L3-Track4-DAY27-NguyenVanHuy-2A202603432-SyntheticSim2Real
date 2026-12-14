@@ -16,6 +16,8 @@
 | 4 | Trong hai cách sửa dữ liệu 3D Simulator: thêm nhiễu thật rộng (rớt tín hiệu 78 %, nhiễu biên độ ±340 %) hay thêm nhiễu khớp thống kê của log đêm mưa thật chưa gán nhãn, cách nào cho kết quả tốt hơn trên dữ liệu thật? | Nhiễu khớp thống kê log thật (Targeted DR) tốt hơn, vì nó sửa đúng phần lệch thang đo và tỷ lệ rớt tín hiệu. Nhiễu quá rộng xoá phần lớn đặc trưng phân biệt hai lớp, nên có thể không hơn bao nhiêu so với dữ liệu mô phỏng gốc. |
 | 5 | Khi tăng tỷ lệ dữ liệu tổng hợp sạch `α` lên rất cao (85 %), chỉ số nào sẽ cảnh báo hiện tượng quên nhóm cũ (catastrophic forgetting) trên tập kiểm định thật? | `day_clear_f1` trên tập kiểm định thật sẽ giảm và cảnh báo sớm nhất, do Precision giảm khi báo động giả tăng. `day_clear_recall` có thể vẫn cao, nên chỉ nhìn Recall sẽ dễ bỏ sót. |
 
+> **Nguồn số liệu:** số chính lấy từ `results/` (chạy `python run.py all`). Các phép đo bổ sung ở mục 3–6 (hậu quả của B2–B4, trộn `gen_pool` theo từng loại lỗi nhãn, thử 20 seed) chạy lại bằng `python stretch/verify_report.py`, kết quả lưu ở `stretch/results/report_checks.json`.
+
 ## 2. Kiểm toán ban đầu và rò rỉ cảnh (CP1)
 
 - Recall `v1` khi chia đúng theo cảnh (`honest_split`): ban ngày `day_clear` = 96,7 %, đêm mưa `night_rain` = 61,7 %, `macro_recall` = 87,1 %.
