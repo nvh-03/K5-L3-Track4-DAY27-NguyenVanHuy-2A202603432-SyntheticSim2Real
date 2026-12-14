@@ -1,0 +1,317 @@
+{
+  "MSHV_jitter0px": {
+    "tuning": {
+      "min_iou": 0.4,
+      "min_score": 0.35,
+      "n_tied": 195,
+      "tied_iou_range": [
+        0.1,
+        0.7
+      ],
+      "tied_score_range": [
+        0.0,
+        0.7
+      ]
+    },
+    "fixed": {
+      "min_iou": 0.6,
+      "min_score": 0.55,
+      "kept": 420,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.1,
+      "night_rain_recall": 0.95,
+      "day_clear_f1": 0.945055
+    },
+    "tuned": {
+      "min_iou": 0.4,
+      "min_score": 0.35,
+      "kept": 420,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.1,
+      "night_rain_recall": 0.95,
+      "day_clear_f1": 0.945055
+    }
+  },
+  "MSHV_jitter10px": {
+    "tuning": {
+      "min_iou": 0.05,
+      "min_score": 0.35,
+      "n_tied": 15,
+      "tied_iou_range": [
+        0.05,
+        0.05
+      ],
+      "tied_score_range": [
+        0.0,
+        0.7
+      ]
+    },
+    "fixed": {
+      "min_iou": 0.6,
+      "min_score": 0.55,
+      "kept": 340,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.1,
+      "night_rain_recall": 0.95,
+      "day_clear_f1": 0.950276
+    },
+    "tuned": {
+      "min_iou": 0.05,
+      "min_score": 0.35,
+      "kept": 421,
+      "kept_outside_reference": 2,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.983333,
+      "day_clear_f1": 0.934426
+    }
+  },
+  "MSHV_jitter20px": {
+    "tuning": {
+      "min_iou": 0.05,
+      "min_score": 0.35,
+      "n_tied": 15,
+      "tied_iou_range": [
+        0.05,
+        0.05
+      ],
+      "tied_score_range": [
+        0.0,
+        0.7
+      ]
+    },
+    "fixed": {
+      "min_iou": 0.6,
+      "min_score": 0.55,
+      "kept": 122,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.1,
+      "night_rain_recall": 0.95,
+      "day_clear_f1": 0.947658
+    },
+    "tuned": {
+      "min_iou": 0.05,
+      "min_score": 0.35,
+      "kept": 418,
+      "kept_outside_reference": 3,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.983333,
+      "day_clear_f1": 0.934426
+    }
+  },
+  "P1_jitter0px": {
+    "tuning": {
+      "min_iou": 0.05,
+      "min_score": 0.35,
+      "n_tied": 15,
+      "tied_iou_range": [
+        0.05,
+        0.05
+      ],
+      "tied_score_range": [
+        0.0,
+        0.7
+      ]
+    },
+    "fixed": {
+      "min_iou": 0.6,
+      "min_score": 0.55,
+      "kept": 417,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.95,
+      "day_clear_f1": 0.950549
+    },
+    "tuned": {
+      "min_iou": 0.05,
+      "min_score": 0.35,
+      "kept": 418,
+      "kept_outside_reference": 1,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.95,
+      "day_clear_f1": 0.950549
+    }
+  },
+  "P1_jitter10px": {
+    "tuning": {
+      "min_iou": 0.05,
+      "min_score": 0.35,
+      "n_tied": 15,
+      "tied_iou_range": [
+        0.05,
+        0.05
+      ],
+      "tied_score_range": [
+        0.0,
+        0.7
+      ]
+    },
+    "fixed": {
+      "min_iou": 0.6,
+      "min_score": 0.55,
+      "kept": 337,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.95,
+      "day_clear_f1": 0.950549
+    },
+    "tuned": {
+      "min_iou": 0.05,
+      "min_score": 0.35,
+      "kept": 418,
+      "kept_outside_reference": 1,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.95,
+      "day_clear_f1": 0.950549
+    }
+  },
+  "P1_jitter20px": {
+    "tuning": {
+      "min_iou": 0.05,
+      "min_score": 0.35,
+      "n_tied": 15,
+      "tied_iou_range": [
+        0.05,
+        0.05
+      ],
+      "tied_score_range": [
+        0.0,
+        0.7
+      ]
+    },
+    "fixed": {
+      "min_iou": 0.6,
+      "min_score": 0.55,
+      "kept": 121,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.933333,
+      "day_clear_f1": 0.945055
+    },
+    "tuned": {
+      "min_iou": 0.05,
+      "min_score": 0.35,
+      "kept": 413,
+      "kept_outside_reference": 3,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.95,
+      "day_clear_f1": 0.950549
+    }
+  },
+  "P2_jitter0px": {
+    "tuning": {
+      "min_iou": 0.35,
+      "min_score": 0.35,
+      "n_tied": 195,
+      "tied_iou_range": [
+        0.05,
+        0.65
+      ],
+      "tied_score_range": [
+        0.0,
+        0.7
+      ]
+    },
+    "fixed": {
+      "min_iou": 0.6,
+      "min_score": 0.55,
+      "kept": 444,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.966667,
+      "day_clear_f1": 0.952381
+    },
+    "tuned": {
+      "min_iou": 0.35,
+      "min_score": 0.35,
+      "kept": 444,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.966667,
+      "day_clear_f1": 0.952381
+    }
+  },
+  "P2_jitter10px": {
+    "tuning": {
+      "min_iou": 0.15,
+      "min_score": 0.35,
+      "n_tied": 75,
+      "tied_iou_range": [
+        0.05,
+        0.25
+      ],
+      "tied_score_range": [
+        0.0,
+        0.7
+      ]
+    },
+    "fixed": {
+      "min_iou": 0.6,
+      "min_score": 0.55,
+      "kept": 364,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.966667,
+      "day_clear_f1": 0.952646
+    },
+    "tuned": {
+      "min_iou": 0.15,
+      "min_score": 0.35,
+      "kept": 444,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.966667,
+      "day_clear_f1": 0.952381
+    }
+  },
+  "P2_jitter20px": {
+    "tuning": {
+      "min_iou": 0.1,
+      "min_score": 0.35,
+      "n_tied": 15,
+      "tied_iou_range": [
+        0.1,
+        0.1
+      ],
+      "tied_score_range": [
+        0.0,
+        0.7
+      ]
+    },
+    "fixed": {
+      "min_iou": 0.6,
+      "min_score": 0.55,
+      "kept": 131,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.966667,
+      "day_clear_f1": 0.955307
+    },
+    "tuned": {
+      "min_iou": 0.1,
+      "min_score": 0.35,
+      "kept": 434,
+      "kept_outside_reference": 0,
+      "clean_precision_kept": 1.0,
+      "selected_alpha": 0.2,
+      "night_rain_recall": 0.966667,
+      "day_clear_f1": 0.952381
+    }
+  }
+}
