@@ -12,7 +12,19 @@
 
 ## 2. Kiểm chứng độc lập
 
-- Nêu ít nhất một kết quả hoặc đoạn mã bạn đã tự kiểm chứng bằng số đo / test (và nếu công cụ AI từng gợi ý sai, nêu rõ chỗ sai và cách phát hiện): Các kiểm chứng dưới đây do Claude chạy trong quá trình làm bài:
+- Nêu ít nhất một kết quả hoặc đoạn mã bạn đã tự kiểm chứng bằng số đo / test (và nếu công cụ AI từng gợi ý sai, nêu rõ chỗ sai và cách phát hiện):
+
+  **Tôi tự chạy lại** (bằng đoạn lệnh do Claude viết), đo trên 60 mẫu dương đêm mưa của tập kiểm định chia theo cảnh:
+
+  | Cấu hình | Số mẫu phát hiện được | Recall đêm mưa |
+  |---|---|---|
+  | `v1`, không trộn (α = 0) | 37/60 | 61,7 % |
+  | Trộn `gen_pool` chưa lọc (α = 0,30) | 28/60 | 46,7 % |
+  | Trộn `gen_pool` đã qua `filter_label_trust` (α = 0,30) | 59/60 | 98,3 % |
+
+  Kết quả khớp với mục 6 của báo cáo. Dữ liệu chưa lọc làm Recall giảm 15,0 điểm % so với `v1`, trái với giả định "tăng nhẹ" trong bản nháp dự đoán 2 của AI.
+
+  **Claude chạy trong quá trình làm bài:**
   - **Test:** 25/25 test công khai đạt; `python evaluate.py` cho 69,53/70 trên P1, P2.
   - **Dự đoán sai được phát hiện bằng số đo:** dự đoán 2 (Claude soạn nháp, tôi đã duyệt và chọn làm dự đoán của mình) cho rằng trộn `gen_pool` chưa lọc vẫn làm tăng Recall đêm mưa. Đo riêng trên dữ liệu của tôi thì Recall giảm từ 61,7 % xuống 46,7 %. Dự đoán 5 (Recall ban ngày vẫn cao) cũng sai một phần. Cả hai được giữ nguyên ở mục 1 và giải thích ở mục 6 của báo cáo.
   - **`build_v2_recipe`:** được thử trên 7 kịch bản khó tự dựng từ `data/generate.py`, mỗi gói có tập test riêng. Điểm trên các seed không dùng để tinh chỉnh là 0,942, gần với 0,944 lúc tinh chỉnh. Các kịch bản này chỉ mô phỏng theo mô tả trong đề, không bảo đảm kết quả trên gói Release Pack.
